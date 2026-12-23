@@ -8,6 +8,8 @@ import flixel.system.FlxAssets.FlxShader;
 import haxe.Json;
 import openfl.utils.Assets;
 
+import shaders.DreamyShader;
+
 using StringTools;
 
 typedef StagePosition =
@@ -343,6 +345,9 @@ class StageManager extends FlxBasic
                 case "FlagEffect":
                     shader = new FlagEffect();
 
+                case "DreamyShader":
+                    shader = new DreamyShader();
+
                 default:
                     trace(
                         "Saxe Stage: Unknown shader: " +
@@ -353,17 +358,14 @@ class StageManager extends FlxBasic
             if (shader == null)
                 continue;
 
-            // Aceita parâmetros diretamente no shader.
             applyShaderValues(shader, shaderData);
 
-            // Também aceita parâmetros dentro de "values".
             var values:Dynamic =
                 Reflect.field(shaderData, "values");
 
             if (values != null)
                 applyShaderValues(shader, values);
 
-            // FlxSprite possui apenas um shader ativo por vez.
             if (sprite.shader != null)
             {
                 trace(
@@ -428,6 +430,19 @@ class StageManager extends FlxBasic
                 flag.setWaveAmplitude(
                     getFloat(values, "uWaveAmplitude", 0.02)
                 );
+        else if (Std.isOfType(shader, DreamyShader))
+{
+    var dreamy:DreamyShader = cast shader;
+
+    if (Reflect.hasField(values, "uSpeed"))
+        dreamy.setSpeed(getFloat(values, "uSpeed", 0.3));
+
+    if (Reflect.hasField(values, "uFrequency"))
+        dreamy.setFrequency(getFloat(values, "uFrequency", 5.0));
+
+    if (Reflect.hasField(values, "uWaveAmplitude"))
+        dreamy.setWaveAmplitude(getFloat(values, "uWaveAmplitude", 0.02));
+}
         }
     }
 
@@ -492,6 +507,25 @@ class StageManager extends FlxBasic
                             parameterName
                         );
                 }
+                else if (Std.isOfType(entry.shader, DreamyShader))
+{
+    var dreamy:DreamyShader = cast entry.shader;
+
+    switch (parameterName)
+    {
+        case "uSpeed":
+            dreamy.setSpeed(value);
+
+        case "uFrequency":
+            dreamy.setFrequency(value);
+
+        case "uWaveAmplitude":
+            dreamy.setWaveAmplitude(value);
+
+        default:
+            trace("Saxe Stage: Unknown Dreamy parameter: " + parameterName);
+    }
+}
             }
         }
     }
@@ -512,6 +546,10 @@ class StageManager extends FlxBasic
             else if (Std.isOfType(entry.shader, FlagEffect))
             {
                 (cast entry.shader:FlagEffect).updateShader(elapsed);
+            }
+            else if (Std.isOfType(entry.shader, DreamyShader))
+            {
+                (cast entry.shader:DreamyShader).updateShader(elapsed);
             }
         }
     }

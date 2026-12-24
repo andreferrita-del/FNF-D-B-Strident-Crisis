@@ -243,6 +243,7 @@ private function fadeCharacter(
 // RAINBOW EYESORES
 // --------------------------------------------------
 
+
 private function rainbowEyesores(
     value1:String,
     value2:String
@@ -279,7 +280,7 @@ private function rainbowEyesores(
 
     if (rainbowCore != null)
     {
-        PlayState.remove(rainbowCore, true);
+        playState.remove(rainbowCore, true);
         rainbowCore.destroy();
         rainbowCore = null;
     }
@@ -311,7 +312,7 @@ private function rainbowEyesores(
 
     // Camera
     rainbowCore.scrollFactor.set(0, 0);
-    rainbowCore.cameras = [PlayState.camGame];
+    rainbowCore.cameras = [playState.camGame];
 
     // Blend mode
     rainbowCore.blend = BlendMode.MULTIPLY;
@@ -319,48 +320,33 @@ private function rainbowEyesores(
     // Visible
     rainbowCore.alpha = 1;
 
-    PlayState.add(rainbowCore);
+    playState.add(rainbowCore);
 
     // Wait before fading out
     rainbowTimer = new FlxTimer();
 
-    rainbowTimer.start(moment, function(_)
+    rainbowTimer.start(moment, function(timer:FlxTimer)
     {
         if (rainbowCore == null)
             return;
 
-        new FlxTimer().start(2.0, function(timer:FlxTimer)
-{
-    FlxTween.tween(eyesore, {alpha: 0}, 0.5, {
-        onComplete: function(tween:FlxTween)
+        // Fade duration controlled by FlxTimer
+        rainbowTimer = new FlxTimer();
+
+        rainbowTimer.start(0.5, function(fadeTimer:FlxTimer)
         {
-            playState.remove(eyesore);
-            eyesore.destroy();
-        }
-    });
-});
+            if (rainbowCore == null)
+                return;
 
-        // Fade out
-        rainbowTween = FlxTween.tween(
-            rainbowCore,
-            {alpha: 0},
-            fadeDuration,
-            {
-                ease: FlxEase.linear,
-                onComplete: function(_)
-                {
-                    if (rainbowCore != null)
-                    {
-                        PlayState.remove(rainbowCore, true);
-                        rainbowCore.destroy();
-                        rainbowCore = null;
-                    }
+            rainbowCore.alpha = 0;
 
-                    rainbowTween = null;
-                    rainbowTimer = null;
-                }
-            }
-        );
+            playState.remove(rainbowCore, true);
+            rainbowCore.destroy();
+            rainbowCore = null;
+
+            rainbowTimer = null;
+            rainbowTween = null;
+        });
     });
 }
 

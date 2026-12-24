@@ -1,0 +1,61 @@
+{
+  "image": "characters/Saper",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -80.0,
+    "y": -10.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Saper Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Saper Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -27.0,
+      "offsetY": -43.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Saper Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -9.0,
+      "offsetY": 19.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Saper Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 11.0,
+      "offsetY": -12.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Saper Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -48.0,
+      "offsetY": -14.0
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "Tri-DimensionV2",
+  "name": "Tri-DimensionV2",
+  "storyName": "The Tri-Dimension",
+  "weekBackground": "expungeds",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Cheating",
+      "character": "3d",
+      "color": [
+        26,
+        195,
+        33
+      ]
+    },
+    {
+      "name": "Unfairness",
+      "character": "unfairbambi",
+      "color": [
+        160,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Opposition",
+      "character": "oppoexpunged",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Thearchy",
+      "character": "thearexpunged",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Transcendent",
+      "character": "thearexpunged",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Tsukareta",
+      "character": "tsukareta",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Exasperation",
+      "character": "phono",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

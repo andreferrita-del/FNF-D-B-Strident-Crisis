@@ -1,0 +1,61 @@
+{
+  "image": "characters/UNFAIR_GUY_FAICNG_FORWARD",
+  "scale": 2.1,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -890.0,
+    "y": -530.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 222.0,
+      "offsetY": 225.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 249.0,
+      "offsetY": 195.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 30.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 236.0,
+      "offsetY": 235.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 230.0,
+      "offsetY": 2.0
+    },
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 250.0,
+      "offsetY": 170.0
+    }
+  ]
+}

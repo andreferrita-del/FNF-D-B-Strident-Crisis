@@ -1,0 +1,30 @@
+{
+  "name": "flipnote",
+  "cameraZoom": 0.5,
+  "background": "",
+  "objects": [
+    {
+      "name": "theBg",
+      "image": "stages/flipnote/flipnote",
+      "x": -740.0,
+      "y": -780.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 980.0,
+    "y": 120.0
+  },
+  "opponent": {
+    "x": 200.0,
+    "y": 120.0
+  },
+  "girlfriend": {
+    "x": 480.0,
+    "y": 150.0
+  }
+}

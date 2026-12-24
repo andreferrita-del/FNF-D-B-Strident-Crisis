@@ -1,0 +1,108 @@
+{
+  "id": "coolshit2V2",
+  "name": "coolshit2V2",
+  "storyName": "bonus",
+  "weekBackground": "",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Flip Phone",
+      "character": "linbi",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Memories",
+      "character": "bevelbambi",
+      "color": [
+        0,
+        175,
+        0
+      ]
+    },
+    {
+      "name": "Cyanide",
+      "character": "dortas",
+      "color": [
+        160,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "High Serve",
+      "character": "bambinton",
+      "color": [
+        0,
+        145,
+        255
+      ]
+    },
+    {
+      "name": "Dwindling",
+      "character": "carl",
+      "color": [
+        146,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Roll The Dice",
+      "character": "wize",
+      "color": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Epitome",
+      "character": "epitome",
+      "color": [
+        0,
+        60,
+        0
+      ]
+    },
+    {
+      "name": "Fucked",
+      "character": "hjoim",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Tribulation",
+      "character": "tribulation",
+      "color": [
+        40,
+        40,
+        80
+      ]
+    },
+    {
+      "name": "Shiny",
+      "character": "diambi",
+      "color": [
+        0,
+        0,
+        113
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/epitomeMan",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 185.0,
+    "y": 50.0
+  },
+  "cameraPosition": {
+    "x": -450.0,
+    "y": -20.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "Gerald Uo",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 399.0,
+      "offsetY": 281.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Gerald Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 283.0,
+      "offsetY": 23.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Gerald Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 666.0,
+      "offsetY": 13.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Gerald Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 295.0,
+      "offsetY": 9.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Gerald Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 321.0,
+      "offsetY": 84.0
+    }
+  ]
+}

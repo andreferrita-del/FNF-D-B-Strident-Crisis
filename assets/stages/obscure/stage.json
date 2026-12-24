@@ -1,0 +1,40 @@
+{
+  "name": "obscure",
+  "cameraZoom": 0.6,
+  "background": "",
+  "objects": [
+    {
+      "name": "bambi/amogus",
+      "image": "stages/obscure/amogus",
+      "x": -600.0,
+      "y": -400.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "FlagEffect",
+          "values": {
+            "uSpeed": 5.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.0
+    }
+  ],
+  "boyfriend": {
+    "x": 900.0,
+    "y": 600.0
+  },
+  "opponent": {
+    "x": -500.0,
+    "y": 600.0
+  },
+  "girlfriend": {
+    "x": 100.0,
+    "y": 650.0
+  }
+}

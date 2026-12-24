@@ -1,0 +1,61 @@
+{
+  "image": "characters/oppositionbambi",
+  "scale": 1.1,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 50.0,
+    "y": 80.0
+  },
+  "cameraPosition": {
+    "x": 20.0,
+    "y": 170.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 149.0,
+      "offsetY": -165.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 76.0,
+      "offsetY": -188.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -94.0,
+      "offsetY": -265.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -26.0,
+      "offsetY": -208.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -53.0,
+      "offsetY": -237.0
+    }
+  ]
+}

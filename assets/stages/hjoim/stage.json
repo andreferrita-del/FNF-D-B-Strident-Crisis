@@ -1,0 +1,30 @@
+{
+  "name": "hjoim",
+  "cameraZoom": 0.8,
+  "background": "",
+  "objects": [
+    {
+      "name": "bg",
+      "image": "stages/hjoim/hjoimbg",
+      "x": -343.15,
+      "y": -295.45,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 914.2,
+    "y": -102.55
+  },
+  "opponent": {
+    "x": 0.0,
+    "y": -84.2
+  },
+  "girlfriend": {
+    "x": 250.2,
+    "y": -50.55
+  }
+}

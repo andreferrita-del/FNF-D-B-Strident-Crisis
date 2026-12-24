@@ -1,0 +1,61 @@
+{
+  "image": "characters/BenoitDivinity",
+  "scale": 1.9,
+  "flipX": false,
+  "antialiasing": false,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -80.0,
+    "y": 70.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "singLEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -200.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "singDOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -70.0,
+      "offsetY": -230.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "singUP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -80.0,
+      "offsetY": -190.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "singRIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -210.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -30.0,
+      "offsetY": -210.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/unfairbambi",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -120.0,
+    "y": -280.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -10.0,
+      "offsetY": 150.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "singUP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 82.0,
+      "offsetY": 265.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "singLEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 339.0,
+      "offsetY": 85.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "singRIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -84.0,
+      "offsetY": 125.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "singDOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 160.0,
+      "offsetY": -78.0
+    }
+  ]
+}

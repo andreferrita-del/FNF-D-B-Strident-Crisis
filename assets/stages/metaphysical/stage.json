@@ -1,0 +1,30 @@
+{
+  "name": "metaphysical",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "bg",
+      "image": "stages/metaphysical/metabg",
+      "x": -100.0,
+      "y": -50.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 780.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

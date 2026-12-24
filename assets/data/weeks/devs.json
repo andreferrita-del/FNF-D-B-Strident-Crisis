@@ -1,0 +1,27 @@
+{
+  "id": "devs",
+  "name": "devs",
+  "storyName": "WOaghers Dev Team SOng",
+  "weekBackground": "",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Homies",
+      "character": "face",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

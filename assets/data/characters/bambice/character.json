@@ -1,0 +1,61 @@
+{
+  "image": "characters/bambice",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 110.0,
+    "y": 390.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Bambice Idle instance",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -320.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Bambice Left instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -142.0,
+      "offsetY": -333.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Bambice Right instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -110.0,
+      "offsetY": -343.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Bambice Down instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -123.0,
+      "offsetY": -342.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Bambice Up instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -101.0,
+      "offsetY": -325.0
+    }
+  ]
+}

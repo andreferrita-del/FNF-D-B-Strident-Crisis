@@ -1,0 +1,119 @@
+{
+  "image": "characters/bamb",
+  "scale": 0.8,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -750.0,
+    "y": -200.0
+  },
+  "cameraPosition": {
+    "x": 80.0,
+    "y": 180.0
+  },
+  "animations": [
+    {
+      "name": "danceLeft",
+      "prefix": "Bamb Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "danceRight",
+      "prefix": "Bamb Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Bamb Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Bamb Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Bamb Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Bamb Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -50.0
+    }
+  ]
+}

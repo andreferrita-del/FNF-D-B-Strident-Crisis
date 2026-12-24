@@ -1,0 +1,61 @@
+{
+  "image": "characters/random bambi guy",
+  "scale": 1.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -690.0,
+    "y": -360.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 579.0,
+      "offsetY": -55.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 376.0,
+      "offsetY": -45.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 510.0,
+      "offsetY": 122.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 422.0,
+      "offsetY": -15.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 430.0,
+      "offsetY": -60.0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "Saxe",
+  "song": "wowowiwiba",
+  "bpm": 225.0,
+  "speed": 3.4,
+  "needsVoices": true,
+  "player1": "bambi",
+  "player2": "bambitired",
+  "gfVersion": "gf",
+  "stage": "farm",
+  "notes": [
+    {
+      "time": 22866.6666666667,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "0.99"
+    },
+    {
+      "time": 81666.6666666667,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "0.5"
+    },
+    {
+      "time": 81669.4444444445,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "0.5"
+    },
+    {
+      "time": 81672.2222222222,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "2"
+    }
+  ],
+  "bpmChanges": [],
+  "events": []
+}

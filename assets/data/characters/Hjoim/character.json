@@ -1,0 +1,61 @@
+{
+  "image": "characters/Hjoim",
+  "scale": 1.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -120.0,
+    "y": -180.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Hjoim Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 230.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Hjoim Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 130.0,
+      "offsetY": 230.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Hjoim Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 40.0,
+      "offsetY": 170.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Hjoim Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 30.0,
+      "offsetY": 260.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Hjoim Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -30.0,
+      "offsetY": 205.0
+    }
+  ]
+}

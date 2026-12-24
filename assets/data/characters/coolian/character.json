@@ -1,0 +1,61 @@
+{
+  "image": "characters/coolian",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 0.0,
+    "y": 290.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -144.0,
+      "offsetY": -325.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -40.0,
+      "offsetY": -323.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -88.0,
+      "offsetY": -295.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -104.0,
+      "offsetY": -627.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -32.0,
+      "offsetY": -225.0
+    }
+  ]
+}

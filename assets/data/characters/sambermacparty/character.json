@@ -1,0 +1,61 @@
+{
+  "image": "characters/sambermacparty",
+  "scale": 1.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -110.0,
+    "y": 30.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "SamMacIdle",
+      "fps": 14.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -120.0,
+      "offsetY": -20.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "SamMacLeft",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 220.0,
+      "offsetY": -17.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "SamMacRight",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -200.0,
+      "offsetY": -36.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "SamMacUp",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -126.0,
+      "offsetY": 100.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "SamMacDown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -66.0,
+      "offsetY": -140.0
+    }
+  ]
+}

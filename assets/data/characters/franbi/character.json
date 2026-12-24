@@ -1,0 +1,61 @@
+{
+  "image": "characters/franbi",
+  "scale": 1.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -20.0,
+    "y": -170.0
+  },
+  "animations": [
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -72.0,
+      "offsetY": 234.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 10.0,
+      "offsetY": 160.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 212.0,
+      "offsetY": 51.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 822.0,
+      "offsetY": 148.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 20.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 200.0,
+      "offsetY": 370.0
+    }
+  ]
+}

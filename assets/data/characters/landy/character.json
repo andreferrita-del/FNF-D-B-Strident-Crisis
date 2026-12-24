@@ -1,0 +1,61 @@
+{
+  "image": "characters/landy",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 100.0,
+    "y": -20.0
+  },
+  "animations": [
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -196.0,
+      "offsetY": -205.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -129.0,
+      "offsetY": -142.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -143.0,
+      "offsetY": -207.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 23.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -130.0,
+      "offsetY": -214.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -80.0,
+      "offsetY": -70.0
+    }
+  ]
+}

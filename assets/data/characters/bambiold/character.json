@@ -1,0 +1,61 @@
+{
+  "image": "characters/bambiold",
+  "scale": 1.0,
+  "flipX": true,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 130.0,
+    "y": 350.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "MARCELLO idle dance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -120.0,
+      "offsetY": -350.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "MARCELLO NOTE DOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -110.0,
+      "offsetY": -358.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "MARCELLO NOTE LEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -111.0,
+      "offsetY": -345.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "MARCELLO NOTE UP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -98.0,
+      "offsetY": -345.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "MARCELLO NOTE RIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -114.0,
+      "offsetY": -355.0
+    }
+  ]
+}

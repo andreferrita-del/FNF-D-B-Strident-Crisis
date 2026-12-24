@@ -1,0 +1,41 @@
+{
+  "name": "old_bg",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "theBg",
+      "image": "stages/old_bg/davehouseback",
+      "x": -400.0,
+      "y": -240.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "ground",
+      "image": "stages/old_bg/davehousefloor",
+      "x": -480.0,
+      "y": 600.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 780.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": -300.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

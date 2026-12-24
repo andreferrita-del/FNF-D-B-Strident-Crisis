@@ -1,0 +1,180 @@
+{
+  "id": "coolshitV2",
+  "name": "coolshitV2",
+  "storyName": "bonus",
+  "weekBackground": "",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Ornery",
+      "character": "nampi",
+      "color": [
+        200,
+        215,
+        0
+      ]
+    },
+    {
+      "name": "Golden",
+      "character": "benson",
+      "color": [
+        240,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "Potent",
+      "character": "potent",
+      "color": [
+        130,
+        130,
+        130
+      ]
+    },
+    {
+      "name": "Obscure",
+      "character": "samber",
+      "color": [
+        206,
+        173,
+        0
+      ]
+    },
+    {
+      "name": "Mac Party",
+      "character": "sammac",
+      "color": [
+        206,
+        173,
+        0
+      ]
+    },
+    {
+      "name": "Cheeting",
+      "character": "samber",
+      "color": [
+        206,
+        173,
+        0
+      ]
+    },
+    {
+      "name": "Delirium",
+      "character": "impossible",
+      "color": [
+        0,
+        20,
+        40
+      ]
+    },
+    {
+      "name": "Ether",
+      "character": "bamb",
+      "color": [
+        0,
+        0,
+        20
+      ]
+    },
+    {
+      "name": "Opposition But Awesome",
+      "character": "god",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Metaphysical",
+      "character": "meta",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Family Bonding",
+      "character": "bumbo",
+      "color": [
+        0,
+        113,
+        253
+      ]
+    },
+    {
+      "name": "mati spits a fact",
+      "character": "descarga",
+      "color": [
+        195,
+        195,
+        175
+      ]
+    },
+    {
+      "name": "Automation",
+      "character": "bumbo",
+      "color": [
+        0,
+        113,
+        253
+      ]
+    },
+    {
+      "name": "Theoretical",
+      "character": "theorexpunged",
+      "color": [
+        126,
+        73,
+        215
+      ]
+    },
+    {
+      "name": "Idot",
+      "character": "idiot",
+      "color": [
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "7 Cubed",
+      "character": "3dseven",
+      "color": [
+        200,
+        0,
+        180
+      ]
+    },
+    {
+      "name": "Paperbound",
+      "character": "paperbound",
+      "color": [
+        175,
+        0,
+        135
+      ]
+    },
+    {
+      "name": "Nihility",
+      "character": "orbi",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

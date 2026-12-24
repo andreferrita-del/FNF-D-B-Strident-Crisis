@@ -1,0 +1,54 @@
+{
+  "id": "The-Burning-FarmV2",
+  "name": "The-Burning-FarmV2",
+  "storyName": "The Burning Farm",
+  "weekBackground": "hellfarm",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Reality-Breaking",
+      "character": "angrymarelo",
+      "color": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Dismember",
+      "character": "angrymarelo",
+      "color": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Endeavour",
+      "character": "garcello",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Tenacity",
+      "character": "garcello",
+      "color": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

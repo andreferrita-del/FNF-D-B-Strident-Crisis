@@ -1,0 +1,97 @@
+{
+  "image": "characters/3DDave",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -150.0,
+    "y": 100.0
+  },
+  "cameraPosition": {
+    "x": 70.0,
+    "y": 70.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "IDLE",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -95.0,
+      "offsetY": 40.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "DOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -85.0,
+      "offsetY": 30.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "LEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -85.0,
+      "offsetY": 4.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "UP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -155.0,
+      "offsetY": 50.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "RIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -115.0,
+      "offsetY": 60.0
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "DOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT-miss",
+      "prefix": "LEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singUP-miss",
+      "prefix": "UP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singRIGHT-miss",
+      "prefix": "RIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  ]
+}

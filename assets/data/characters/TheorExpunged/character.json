@@ -1,0 +1,61 @@
+{
+  "image": "characters/TheorExpunged",
+  "scale": 1.8,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -610.0,
+    "y": -280.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "singLEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 96.0,
+      "offsetY": -2.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "singRIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 170.0,
+      "offsetY": 16.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "singDOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 218.0,
+      "offsetY": -95.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "singUP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 148.0,
+      "offsetY": 95.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 148.0,
+      "offsetY": 15.0
+    }
+  ]
+}

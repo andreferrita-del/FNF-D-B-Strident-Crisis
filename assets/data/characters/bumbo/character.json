@@ -1,0 +1,61 @@
+{
+  "image": "characters/bumbo",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -150.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 0.0,
+    "y": 60.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Bumbo Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 82.0,
+      "offsetY": -14.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Bumbo Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -40.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Bumbo Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 20.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Bumbo Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -160.0,
+      "offsetY": -20.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Bumbo Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  ]
+}

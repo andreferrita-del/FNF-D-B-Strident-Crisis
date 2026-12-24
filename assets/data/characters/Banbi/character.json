@@ -1,0 +1,79 @@
+{
+  "image": "characters/Banbi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -30.0,
+    "y": -230.0
+  },
+  "animations": [
+    {
+      "name": "danceLeft",
+      "prefix": "Banbi Idle1",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 320.0
+    },
+    {
+      "name": "danceRight",
+      "prefix": "Banbi Idle2",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 320.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Banbi Idle1",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 320.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Banbi Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 150.0,
+      "offsetY": 310.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Banbi Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -125.0,
+      "offsetY": 330.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Banbi Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 25.0,
+      "offsetY": 300.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Banbi Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 74.0,
+      "offsetY": 321.0
+    }
+  ]
+}

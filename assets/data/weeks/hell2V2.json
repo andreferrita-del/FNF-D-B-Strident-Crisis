@@ -1,0 +1,45 @@
+{
+  "id": "hell2V2",
+  "name": "hell2V2",
+  "storyName": "",
+  "weekBackground": "",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Futile",
+      "character": "futilebambi",
+      "color": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Vs-dave-halloween",
+      "character": "gary",
+      "color": [
+        0,
+        200,
+        40
+      ]
+    },
+    {
+      "name": "Spamophobia",
+      "character": "nimbi",
+      "color": [
+        0,
+        180,
+        0
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

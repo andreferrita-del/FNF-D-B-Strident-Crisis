@@ -1,0 +1,61 @@
+{
+  "image": "characters/newgreen",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -560.0,
+    "y": -90.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 40.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 360.0,
+      "offsetY": -60.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 54.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 344.0,
+      "offsetY": 51.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 54.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 325.0,
+      "offsetY": -20.0
+    },
+    {
+      "name": "idle",
+      "prefix": "beatright",
+      "fps": 30.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 300.0,
+      "offsetY": -50.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 44.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 405.0,
+      "offsetY": -70.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/god",
+  "scale": 1.5,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -150.0,
+    "y": 100.0
+  },
+  "cameraPosition": {
+    "x": -150.0,
+    "y": -510.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "m-best idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -6.0,
+      "offsetY": 393.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "m-best down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 109.0,
+      "offsetY": 375.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "m-best up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -6.0,
+      "offsetY": 393.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "m-best left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 67.0,
+      "offsetY": 365.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "m-best right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -48.0,
+      "offsetY": 368.0
+    }
+  ]
+}

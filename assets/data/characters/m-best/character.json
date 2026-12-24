@@ -1,0 +1,61 @@
+{
+  "image": "characters/m-best",
+  "scale": 0.65,
+  "flipX": false,
+  "antialiasing": false,
+  "position": {
+    "x": -150.0,
+    "y": -100.0
+  },
+  "cameraPosition": {
+    "x": 90.0,
+    "y": 160.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "m-best idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 1.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "m-best up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 5.0,
+      "offsetY": 37.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "m-best right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "m-best left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 40.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "m-best down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 14.0,
+      "offsetY": 0.0
+    }
+  ]
+}

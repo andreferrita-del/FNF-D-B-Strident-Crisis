@@ -1,0 +1,61 @@
+{
+  "image": "characters/potentbambi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": false,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -130.0,
+    "y": 120.0
+  },
+  "animations": [
+    {
+      "name": "singDOWN",
+      "prefix": "POTENTDOWN instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -60.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "POTENTLEFT instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -25.0,
+      "offsetY": -35.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "POTENTRIGHT instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -55.0,
+      "offsetY": -39.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "POTENTUP instance",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -81.0,
+      "offsetY": 4.0
+    },
+    {
+      "name": "idle",
+      "prefix": "POTENTIDLE instance",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -10.0,
+      "offsetY": -30.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/Benson",
+  "scale": 1.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -130.0,
+    "y": 120.0
+  },
+  "animations": [
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 24.0,
+      "offsetY": -95.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 30.0,
+      "offsetY": -280.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -26.0,
+      "offsetY": -129.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 262.0,
+      "offsetY": -62.0
+    },
+    {
+      "name": "idle",
+      "prefix": "benson idle",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -20.0,
+      "offsetY": -90.0
+    }
+  ]
+}

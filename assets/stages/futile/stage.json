@@ -1,0 +1,18 @@
+{
+  "name": "futile",
+  "cameraZoom": 0.6,
+  "background": "",
+  "objects": [],
+  "boyfriend": {
+    "x": 900.0,
+    "y": 600.0
+  },
+  "opponent": {
+    "x": -500.0,
+    "y": 600.0
+  },
+  "girlfriend": {
+    "x": 100.0,
+    "y": 650.0
+  }
+}

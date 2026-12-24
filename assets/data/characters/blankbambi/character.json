@@ -1,0 +1,61 @@
+{
+  "image": "characters/blankbambi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": -200.0
+  },
+  "cameraPosition": {
+    "x": 100.0,
+    "y": -40.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "blankbambi IDLE",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "blankbambi RIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "blankbambi DOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "blankbambi UP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "blankbambi LEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    }
+  ]
+}

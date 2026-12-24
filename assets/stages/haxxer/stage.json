@@ -1,0 +1,43 @@
+{
+  "name": "haxxer",
+  "cameraZoom": 0.7,
+  "background": "",
+  "objects": [
+    {
+      "name": "haxxer/ornerybg",
+      "image": "stages/haxxer/ornerybg",
+      "x": -600.0,
+      "y": -200.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [],
+      "scaleY": 1.0
+    },
+    {
+      "name": "haxxer/Cubespin",
+      "image": "stages/haxxer/Cubespin",
+      "x": -600.0,
+      "y": -200.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [],
+      "scaleY": 1.0
+    }
+  ],
+  "boyfriend": {
+    "x": 1080.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": -500.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

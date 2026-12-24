@@ -1,0 +1,27 @@
+{
+  "id": "hellV2",
+  "name": "hellV2",
+  "storyName": "???",
+  "weekBackground": "him",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Pessimistic",
+      "character": "hellbreaker",
+      "color": [
+        40,
+        0,
+        0
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

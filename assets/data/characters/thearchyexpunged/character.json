@@ -1,0 +1,61 @@
+{
+  "image": "characters/thearchyexpunged",
+  "scale": 1.8,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -260.0,
+    "y": 80.0
+  },
+  "cameraPosition": {
+    "x": -250.0,
+    "y": -290.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Thearchy Man Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 160.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Thearchy Man Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -570.0,
+      "offsetY": 80.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Thearchy Man Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -60.0,
+      "offsetY": -160.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Thearchy Man Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -60.0,
+      "offsetY": 410.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Thearchy Man Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 370.0,
+      "offsetY": 120.0
+    }
+  ]
+}

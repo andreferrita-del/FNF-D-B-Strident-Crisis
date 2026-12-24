@@ -1,0 +1,61 @@
+{
+  "image": "characters/nampi",
+  "scale": 0.7,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -70.0,
+    "y": -190.0
+  },
+  "animations": [
+    {
+      "name": "singRIGHT",
+      "prefix": "Nampi Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 124.0,
+      "offsetY": 475.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Nampi Idle",
+      "fps": 14.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 220.0,
+      "offsetY": 470.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Nampi Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 240.0,
+      "offsetY": 340.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Nampi Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 472.0,
+      "offsetY": 468.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Nampi Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 194.0,
+      "offsetY": 541.0
+    }
+  ]
+}

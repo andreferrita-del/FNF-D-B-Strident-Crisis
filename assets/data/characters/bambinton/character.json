@@ -1,0 +1,61 @@
+{
+  "image": "characters/bambinton",
+  "scale": 0.6,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -205.0,
+    "y": -270.0
+  },
+  "cameraPosition": {
+    "x": -30.0,
+    "y": 300.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "bambintonLeft",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 374.0,
+      "offsetY": -174.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "bambintonRight",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 110.0,
+      "offsetY": -146.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "bambintonDown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -22.0,
+      "offsetY": -180.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "bambintonUp",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 40.0,
+      "offsetY": -125.0
+    },
+    {
+      "name": "idle",
+      "prefix": "bambintonIdle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 40.0,
+      "offsetY": -145.0
+    }
+  ]
+}

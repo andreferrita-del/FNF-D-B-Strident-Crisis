@@ -1,0 +1,45 @@
+{
+  "id": "unknown",
+  "name": "unknown",
+  "storyName": "....",
+  "weekBackground": "faking",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Faker",
+      "character": "faker",
+      "color": [
+        75,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Divinity",
+      "character": "faker",
+      "color": [
+        26,
+        26,
+        26
+      ]
+    },
+    {
+      "name": "Incinerate",
+      "character": "oppx",
+      "color": [
+        26,
+        26,
+        26
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

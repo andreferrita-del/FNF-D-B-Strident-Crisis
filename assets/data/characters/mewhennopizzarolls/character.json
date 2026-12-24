@@ -1,0 +1,97 @@
+{
+  "image": "characters/mewhennopizzarolls",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -70.0,
+    "y": 20.0
+  },
+  "cameraPosition": {
+    "x": 80.0,
+    "y": 460.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "a_bambi idle",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -390.0
+    },
+    {
+      "name": "hey",
+      "prefix": "a_bambi phone",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -56.0,
+      "offsetY": -306.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "a_bambi up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -126.0,
+      "offsetY": -348.0
+    },
+    {
+      "name": "throw",
+      "prefix": "a_bambi throw",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 10.0,
+      "offsetY": -366.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "a_bambi left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -45.0,
+      "offsetY": -396.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "a_bambi right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -134.0,
+      "offsetY": -386.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "a_bambi down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -137.0,
+      "offsetY": -415.0
+    },
+    {
+      "name": "idiot",
+      "prefix": "bambi idiot",
+      "fps": 27.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -150.0,
+      "offsetY": -391.0
+    },
+    {
+      "name": "take out",
+      "prefix": "shredder take out",
+      "fps": 36.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -118.0,
+      "offsetY": -375.0
+    }
+  ]
+}

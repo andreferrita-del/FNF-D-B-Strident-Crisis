@@ -1,0 +1,77 @@
+{
+  "name": "nightfarm",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "sky",
+      "image": "stages/nightfarm/sky",
+      "x": -680.0,
+      "y": -130.0,
+      "scrollX": 0.1,
+      "scrollY": 0.1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "hills",
+      "image": "stages/nightfarm/dark_hills",
+      "x": -380.0,
+      "y": 160.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [],
+      "scaleY": 1.0
+    },
+    {
+      "name": "house",
+      "image": "stages/nightfarm/dark_house",
+      "x": -400.0,
+      "y": 250.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [],
+      "scaleY": 1.0
+    },
+    {
+      "name": "land",
+      "image": "stages/nightfarm/dark_land",
+      "x": -650.0,
+      "y": 600.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [],
+      "scaleY": 1.0
+    },
+    {
+      "name": "fence",
+      "image": "stages/nightfarm/dark_fence",
+      "x": -350.0,
+      "y": 150.0,
+      "scrollX": 1.0,
+      "scrollY": 1.0,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 780.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

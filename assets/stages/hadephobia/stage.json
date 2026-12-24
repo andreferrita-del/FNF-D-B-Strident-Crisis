@@ -1,0 +1,40 @@
+{
+  "name": "hadephobia",
+  "cameraZoom": 0.6,
+  "background": "",
+  "objects": [
+    {
+      "name": "bambi/HADEPHOBIABG",
+      "image": "stages/hadephobia/HADEPHOBIABG",
+      "x": -1000.0,
+      "y": -200.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 2.0,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "FlagEffect",
+          "values": {
+            "uSpeed": 2.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 2.0
+    }
+  ],
+  "boyfriend": {
+    "x": 900.0,
+    "y": 600.0
+  },
+  "opponent": {
+    "x": -500.0,
+    "y": 600.0
+  },
+  "girlfriend": {
+    "x": 100.0,
+    "y": 650.0
+  }
+}

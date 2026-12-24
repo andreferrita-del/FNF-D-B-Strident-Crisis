@@ -1,0 +1,61 @@
+{
+  "image": "characters/wizemad",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 0.0,
+    "y": 40.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 95.0,
+      "offsetY": 38.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -51.0,
+      "offsetY": 33.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 23.0,
+      "offsetY": 10.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -46.0,
+      "offsetY": 106.0
+    },
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 101.0,
+      "offsetY": 94.0
+    }
+  ]
+}

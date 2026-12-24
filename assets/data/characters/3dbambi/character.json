@@ -1,0 +1,61 @@
+{
+  "image": "characters/3dbambi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": false,
+  "position": {
+    "x": -90.0,
+    "y": -230.0
+  },
+  "cameraPosition": {
+    "x": 90.0,
+    "y": -110.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "Cheater Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -149.0,
+      "offsetY": 250.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Cheater Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -148.0,
+      "offsetY": 219.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Cheater Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -101.0,
+      "offsetY": 214.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Cheater Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -130.0,
+      "offsetY": 221.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Cheater Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -183.0,
+      "offsetY": 181.0
+    }
+  ]
+}

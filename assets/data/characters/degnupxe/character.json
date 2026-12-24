@@ -1,0 +1,61 @@
+{
+  "image": "characters/degnupxe",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -260.0,
+    "y": -180.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "MetaverseDude idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 170.0,
+      "offsetY": 100.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "MetaverseDude left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 300.0,
+      "offsetY": 100.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "MetaverseDude down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 180.0,
+      "offsetY": 60.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "MetaverseDude up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 170.0,
+      "offsetY": 160.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "MetaverseDude right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 10.0,
+      "offsetY": 100.0
+    }
+  ]
+}

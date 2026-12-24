@@ -1,0 +1,40 @@
+{
+  "name": "idiot",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "idiot3dbackground",
+      "image": "stages/idiot/idiot3dbackground",
+      "x": -250.0,
+      "y": -170.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "FlagEffect",
+          "values": {
+            "uSpeed": 2.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.0
+    }
+  ],
+  "boyfriend": {
+    "x": 770,
+    "y": 100
+  },
+  "opponent": {
+    "x": 100,
+    "y": 100
+  },
+  "girlfriend": {
+    "x": 400,
+    "y": 130
+  }
+}

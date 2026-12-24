@@ -1,0 +1,61 @@
+{
+  "image": "characters/idiot",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -380.0,
+    "y": -150.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idiotidle",
+      "fps": 32.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 190.0,
+      "offsetY": 141.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "idiotleft",
+      "fps": 40.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 314.0,
+      "offsetY": 161.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "idiotright",
+      "fps": 40.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 56.0,
+      "offsetY": 175.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "idiotdown",
+      "fps": 40.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 140.0,
+      "offsetY": 92.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "idiotup",
+      "fps": 40.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 142.0,
+      "offsetY": 224.0
+    }
+  ]
+}

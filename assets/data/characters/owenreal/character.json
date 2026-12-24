@@ -1,0 +1,61 @@
+{
+  "image": "characters/owenreal",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 50.0
+  },
+  "cameraPosition": {
+    "x": -110.0,
+    "y": 210.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "owenidle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -53.0,
+      "offsetY": -140.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "owenright",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -63.0,
+      "offsetY": -135.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "owenup",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -58.0,
+      "offsetY": -113.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "owenleft",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -9.0,
+      "offsetY": -145.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "owendown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -40.0,
+      "offsetY": -210.0
+    }
+  ]
+}

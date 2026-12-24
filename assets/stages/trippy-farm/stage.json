@@ -1,0 +1,30 @@
+{
+  "name": "trippy-farm",
+  "cameraZoom": 1.0,
+  "background": "",
+  "objects": [
+    {
+      "name": "theBg",
+      "image": "stages/trippy-farm/PotentBG",
+      "x": -400.0,
+      "y": -130.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 780.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

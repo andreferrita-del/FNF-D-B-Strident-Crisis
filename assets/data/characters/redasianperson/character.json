@@ -1,0 +1,61 @@
+{
+  "image": "characters/redasianperson",
+  "scale": 2.0,
+  "flipX": false,
+  "antialiasing": false,
+  "position": {
+    "x": 205.0,
+    "y": 85.0
+  },
+  "cameraPosition": {
+    "x": -650.0,
+    "y": -140.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 60.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -70.0,
+      "offsetY": -255.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 60.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 65.0,
+      "offsetY": -133.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 60.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -50.0,
+      "offsetY": -220.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 60.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 240.0,
+      "offsetY": 58.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -120.0,
+      "offsetY": -154.0
+    }
+  ]
+}

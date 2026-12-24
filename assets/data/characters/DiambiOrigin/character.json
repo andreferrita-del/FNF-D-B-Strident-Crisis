@@ -1,0 +1,61 @@
+{
+  "image": "characters/DiambiOrigin",
+  "scale": 1.6,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 0.0,
+    "y": 180.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -53.0,
+      "offsetY": -16.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 172.0,
+      "offsetY": -42.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -76.0,
+      "offsetY": -55.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -40.0,
+      "offsetY": -300.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 22.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -50.0,
+      "offsetY": -20.0
+    }
+  ]
+}

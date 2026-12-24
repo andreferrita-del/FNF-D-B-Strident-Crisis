@@ -1,0 +1,61 @@
+{
+  "image": "characters/lilboi",
+  "scale": 0.6,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 110.0
+  },
+  "cameraPosition": {
+    "x": -50.0,
+    "y": 330.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -4.0,
+      "offsetY": -272.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 49.0,
+      "offsetY": -274.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 1.0,
+      "offsetY": -303.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 11.0,
+      "offsetY": -249.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -52.0,
+      "offsetY": -290.0
+    }
+  ]
+}

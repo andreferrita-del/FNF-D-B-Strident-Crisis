@@ -1,0 +1,61 @@
+{
+  "image": "characters/joolian",
+  "scale": 0.9,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -400.0,
+    "y": -130.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 509.0,
+      "offsetY": 247.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 456.0,
+      "offsetY": 235.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 450.0,
+      "offsetY": 182.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 23.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 482.0,
+      "offsetY": 315.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 15.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 450.0,
+      "offsetY": 250.0
+    }
+  ]
+}

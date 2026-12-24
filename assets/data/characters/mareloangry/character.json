@@ -1,0 +1,61 @@
+{
+  "image": "characters/mareloangry",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 150.0,
+    "y": 210.0
+  },
+  "cameraPosition": {
+    "x": 20.0,
+    "y": 460.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "a_bambi idle",
+      "fps": 20.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -100.0,
+      "offsetY": -330.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "a_bambi up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -78.0,
+      "offsetY": -164.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "a_bambi left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 23.0,
+      "offsetY": -338.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "a_bambi down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 35.0,
+      "offsetY": -362.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "a_bambi right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -41.0,
+      "offsetY": -275.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/bambipissyguitar",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -70.0,
+    "y": 20.0
+  },
+  "cameraPosition": {
+    "x": 90.0,
+    "y": 470.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "shredder idle",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -390.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "shredder left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -102.0,
+      "offsetY": -380.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "shredder right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -211.0,
+      "offsetY": -388.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "shredder down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -116.0,
+      "offsetY": -419.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "shredder up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -139.0,
+      "offsetY": -364.0
+    }
+  ]
+}

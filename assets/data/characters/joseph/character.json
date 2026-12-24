@@ -1,0 +1,61 @@
+{
+  "image": "characters/joseph",
+  "scale": 0.999999999999999,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -780.0,
+    "y": -180.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 772.0,
+      "offsetY": 435.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 586.0,
+      "offsetY": 415.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 670.0,
+      "offsetY": 332.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 612.0,
+      "offsetY": 555.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 770.0,
+      "offsetY": 490.0
+    }
+  ]
+}

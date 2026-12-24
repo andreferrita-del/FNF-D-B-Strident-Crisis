@@ -1,0 +1,40 @@
+{
+  "name": "dortas",
+  "cameraZoom": 0.7,
+  "background": "",
+  "objects": [
+    {
+      "name": "dortas",
+      "image": "stages/dortas/dortas",
+      "x": -290.0,
+      "y": -200.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.3,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "DreamyShader",
+          "values": {
+            "uSpeed": 2.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.3
+    }
+  ],
+  "boyfriend": {
+    "x": 770.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 400.0,
+    "y": 130.0
+  }
+}

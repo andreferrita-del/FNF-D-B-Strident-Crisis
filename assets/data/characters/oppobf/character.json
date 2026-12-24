@@ -1,0 +1,124 @@
+{
+  "image": "characters/oppobf",
+  "scale": 1.2,
+  "flipX": true,
+  "antialiasing": true,
+  "position": {
+    "x": 50.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 240.0,
+    "y": 40.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "BF idle dance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 90.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "BF NOTE DOWN0",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 240.0,
+      "offsetY": -270.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "BF NOTE UP0",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 30.0,
+      "offsetY": -35.0
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "BF NOTE DOWN MISS",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 225.0,
+      "offsetY": -199.0
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "BF NOTE UP MISS",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 24.0,
+      "offsetY": -23.0
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "BF dies",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -101.0
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "BF Dead Loop",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -113.0
+    },
+    {
+      "name": "deathConfirm",
+      "prefix": "BF Dead confirm",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": -108.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "BF NOTE LEFT0",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 206.0,
+      "offsetY": 114.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "BF NOTE RIGHT0",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 250.0,
+      "offsetY": -90.0
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "BF NOTE RIGHT MISS",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 249.0,
+      "offsetY": -93.0
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "BF NOTE LEFT MISS",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 174.0,
+      "offsetY": 76.0
+    }
+  ]
+}

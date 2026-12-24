@@ -1,0 +1,61 @@
+{
+  "image": "characters/phonophobiaexpunged",
+  "scale": 2.2,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -260.0,
+    "y": 80.0
+  },
+  "cameraPosition": {
+    "x": -260.0,
+    "y": -150.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -180.0,
+      "offsetY": -230.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 32.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 599.0,
+      "offsetY": -45.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 36.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -360.0,
+      "offsetY": -278.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -143.0,
+      "offsetY": -225.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 36.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 51.0,
+      "offsetY": 85.0
+    }
+  ]
+}

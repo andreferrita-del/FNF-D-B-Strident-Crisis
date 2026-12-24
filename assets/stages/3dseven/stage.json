@@ -1,0 +1,40 @@
+{
+  "name": "3dseven",
+  "cameraZoom": 0.8,
+  "background": "",
+  "objects": [
+    {
+      "name": "sevenbgdark",
+      "image": "stages/3dseven/sevenbgdark",
+      "x": -400.0,
+      "y": -100.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "DreamyShader",
+          "values": {
+            "uSpeed": 2.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.0
+    }
+  ],
+  "boyfriend": {
+    "x": 770.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 400.0,
+    "y": 130.0
+  }
+}

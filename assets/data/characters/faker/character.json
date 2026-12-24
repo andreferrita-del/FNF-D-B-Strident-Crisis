@@ -1,0 +1,70 @@
+{
+  "image": "characters/faker",
+  "scale": 1.9,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 40.0,
+    "y": 90.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -110.0,
+      "offsetY": -150.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "singDOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -160.0,
+      "offsetY": -98.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "singLEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -141.0,
+      "offsetY": -142.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "singRIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -154.0,
+      "offsetY": -151.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "singUP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -169.0,
+      "offsetY": -185.0
+    },
+    {
+      "name": "laugh",
+      "prefix": "laughLONG",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -230.0,
+      "offsetY": -80.0
+    }
+  ]
+}

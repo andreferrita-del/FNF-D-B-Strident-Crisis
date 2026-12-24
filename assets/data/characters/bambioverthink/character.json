@@ -1,0 +1,61 @@
+{
+  "image": "characters/bambioverthink",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 10.0,
+    "y": -320.0
+  },
+  "cameraPosition": {
+    "x": 30.0,
+    "y": 490.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -163.0,
+      "offsetY": -343.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -211.0,
+      "offsetY": -401.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -96.0,
+      "offsetY": -408.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -136.0,
+      "offsetY": -516.0
+    },
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 20.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -390.0
+    }
+  ]
+}

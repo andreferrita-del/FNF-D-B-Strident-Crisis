@@ -1,0 +1,61 @@
+{
+  "image": "characters/raelbamb",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -520.0,
+    "y": -260.0
+  },
+  "cameraPosition": {
+    "x": -190.0,
+    "y": 80.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -261.0,
+      "offsetY": -254.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 35.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -230.0,
+      "offsetY": -245.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 35.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -60.0,
+      "offsetY": -252.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 35.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 70.0,
+      "offsetY": -187.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 35.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -230.0,
+      "offsetY": -84.0
+    }
+  ]
+}

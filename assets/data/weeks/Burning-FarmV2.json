@@ -1,0 +1,45 @@
+{
+  "id": "Burning-FarmV2",
+  "name": "Burning-FarmV2",
+  "storyName": "the farm...",
+  "weekBackground": "pissy",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Catastrophe",
+      "character": "pissyboy",
+      "color": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "Shattered",
+      "character": "pissyboy",
+      "color": [
+        0,
+        215,
+        0
+      ]
+    },
+    {
+      "name": "Overthink",
+      "character": "overthink",
+      "color": [
+        0,
+        175,
+        0
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

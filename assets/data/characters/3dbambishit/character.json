@@ -1,0 +1,61 @@
+{
+  "image": "characters/3dbambishit",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -90.0,
+    "y": -230.0
+  },
+  "cameraPosition": {
+    "x": 150.0,
+    "y": -340.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "DaveAngry Sing Note UP",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 332.0,
+      "offsetY": 365.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "DaveAngry Sing Note LEFT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 273.0,
+      "offsetY": 325.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "DaveAngry Sing Note RIGHT",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 346.0,
+      "offsetY": 374.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "DaveAngry Sing Note DOWN",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 320.0,
+      "offsetY": 392.0
+    },
+    {
+      "name": "idle",
+      "prefix": "DaveAngry idle dance",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 331.0,
+      "offsetY": 380.0
+    }
+  ]
+}

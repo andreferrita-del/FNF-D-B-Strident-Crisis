@@ -1,0 +1,107 @@
+{
+  "name": "farm",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "theBg",
+      "image": "stages/farm/sky",
+      "x": -680.0,
+      "y": -130.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "hills",
+      "image": "stages/farm/orangey-hills",
+      "x": -380.0,
+      "y": 160.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "farm",
+      "image": "stages/farm/funfarmhouse",
+      "x": 80.0,
+      "y": 200.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "ground",
+      "image": "stages/farm/grass-lands",
+      "x": -480.0,
+      "y": 600.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "corn1",
+      "image": "stages/farm/Cornys",
+      "x": -360.0,
+      "y": 325.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "corn2",
+      "image": "stages/farm/Cornys",
+      "x": 1060.0,
+      "y": 325.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "fence",
+      "image": "stages/farm/crazy-fences",
+      "x": -350.0,
+      "y": 450.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    },
+    {
+      "name": "sign",
+      "image": "stages/farm/Sign",
+      "x": 10.0,
+      "y": 495.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1,
+      "antialiasing": true,
+      "shaders": []
+    }
+  ],
+  "boyfriend": {
+    "x": 780.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 380.0,
+    "y": 130.0
+  }
+}

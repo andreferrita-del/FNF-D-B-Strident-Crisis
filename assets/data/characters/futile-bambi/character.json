@@ -1,0 +1,61 @@
+{
+  "image": "characters/futile-bambi",
+  "scale": 3.9,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -420.0,
+    "y": -400.0
+  },
+  "animations": [
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -194.0,
+      "offsetY": -125.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -338.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -88.0,
+      "offsetY": 25.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 20.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": -60.0,
+      "offsetY": -130.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 99.0,
+      "offsetY": -135.0
+    }
+  ]
+}

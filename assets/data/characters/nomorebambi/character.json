@@ -1,0 +1,70 @@
+{
+  "image": "characters/nomorebambi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 40.0,
+    "y": 290.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "gone",
+      "prefix": "gone",
+      "fps": 7.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -369.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/oppositionexpunged",
+  "scale": 1.8,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -260.0,
+    "y": 80.0
+  },
+  "cameraPosition": {
+    "x": -110.0,
+    "y": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "OppoExpungedIdle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 40.0,
+      "offsetY": 140.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "OppoExpungedLeft",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -111.0,
+      "offsetY": 75.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "OppoExpungedRight",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -183.0,
+      "offsetY": -135.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "OppoExpungedDown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -300.0,
+      "offsetY": -479.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "OppoExpungedUp",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -219.0,
+      "offsetY": 115.0
+    }
+  ]
+}

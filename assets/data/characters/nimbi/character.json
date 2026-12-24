@@ -1,0 +1,61 @@
+{
+  "image": "characters/nimbi",
+  "scale": 2.1,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -520.0,
+    "y": -210.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 269.0,
+      "offsetY": -155.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -4.0,
+      "offsetY": -195.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 170.0,
+      "offsetY": -288.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 202.0,
+      "offsetY": 35.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 190.0,
+      "offsetY": -150.0
+    }
+  ]
+}

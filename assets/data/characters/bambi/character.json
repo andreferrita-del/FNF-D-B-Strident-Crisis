@@ -1,0 +1,142 @@
+{
+  "image": "characters/bambi",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -70.0,
+    "y": 20.0
+  },
+  "cameraPosition": {
+    "x": 80.0,
+    "y": 460.0
+  },
+  "animations": [
+    {
+      "name": "singUP",
+      "prefix": "bambi up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -82.0,
+      "offsetY": -357.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "bambi left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -66.0,
+      "offsetY": -388.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "bambi right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -149.0,
+      "offsetY": -383.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "bambi down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -116.0,
+      "offsetY": -426.0
+    },
+    {
+      "name": "idle",
+      "prefix": "bambi idle",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -140.0,
+      "offsetY": -390.0
+    },
+    {
+      "name": "throw",
+      "prefix": "bambi throw",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -100.0,
+      "offsetY": -370.0
+    },
+    {
+      "name": "hey",
+      "prefix": "bambi phone",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -36.0,
+      "offsetY": -305.0
+    },
+    {
+      "name": "singUP-alt",
+      "prefix": "bambi alt up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -80.0,
+      "offsetY": -280.0
+    },
+    {
+      "name": "singRIGHT-alt",
+      "prefix": "bambi alt right",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -117.0,
+      "offsetY": -380.0
+    },
+    {
+      "name": "singLEFT-alt",
+      "prefix": "bambi alt left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -112.0,
+      "offsetY": -388.0
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "miss left",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -59.0,
+      "offsetY": -377.0
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "miss up",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -69.0,
+      "offsetY": -355.0
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "miss down",
+      "fps": 20.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -101.0,
+      "offsetY": -396.0
+    },
+    {
+      "name": "idiot",
+      "prefix": "bambi idiot",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -135.0,
+      "offsetY": -391.0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "image": "characters/Gary",
+  "scale": 1.4,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 120.0,
+    "y": 160.0
+  },
+  "cameraPosition": {
+    "x": -350.0,
+    "y": -290.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 283.0,
+      "offsetY": 5.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 342.0,
+      "offsetY": -49.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 260.0,
+      "offsetY": 40.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 221.0,
+      "offsetY": -117.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 254.0,
+      "offsetY": 23.0
+    }
+  ]
+}

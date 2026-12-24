@@ -1,0 +1,124 @@
+{
+  "image": "characters/bf-but-cool",
+  "scale": 0.799999999999999,
+  "flipX": true,
+  "antialiasing": true,
+  "position": {
+    "x": -150.0,
+    "y": 100.0
+  },
+  "cameraPosition": {
+    "x": -250.0,
+    "y": 170.0
+  },
+  "animations": [
+    {
+      "name": "deathConfirm",
+      "prefix": "my bro is awake now lmaooo",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -110.0,
+      "offsetY": 260.0
+    },
+    {
+      "name": "firstDeath",
+      "prefix": "fucking dies",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -64.0,
+      "offsetY": -113.0
+    },
+    {
+      "name": "deathLoop",
+      "prefix": "Death loop instance",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -295.0,
+      "offsetY": -200.0
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "Left Miss instance ",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -275.0,
+      "offsetY": -183.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -273.0,
+      "offsetY": -206.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "RIght instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -338.0,
+      "offsetY": -212.0
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "Right Miss instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -338.0,
+      "offsetY": -172.0
+    },
+    {
+      "name": "idle",
+      "prefix": "Idle instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -298.0,
+      "offsetY": -200.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -290.0,
+      "offsetY": -190.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -302.0,
+      "offsetY": -170.0
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "Up Miss instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -301.0,
+      "offsetY": -119.0
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "Down Miss instance",
+      "fps": 1.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -290.0,
+      "offsetY": -150.0
+    }
+  ]
+}

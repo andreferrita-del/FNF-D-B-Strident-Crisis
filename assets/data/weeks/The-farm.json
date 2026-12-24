@@ -1,0 +1,54 @@
+{
+  "id": "The-farm",
+  "name": "The-farm",
+  "storyName": "the farm",
+  "weekBackground": "farm",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "Blocked",
+      "character": "bambi",
+      "color": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "Sweetcorn",
+      "character": "bambi",
+      "color": [
+        0,
+        215,
+        0
+      ]
+    },
+    {
+      "name": "Revise",
+      "character": "bambi",
+      "color": [
+        0,
+        195,
+        0
+      ]
+    },
+    {
+      "name": "Cob",
+      "character": "bambisadfreeplay",
+      "color": [
+        0,
+        175,
+        0
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

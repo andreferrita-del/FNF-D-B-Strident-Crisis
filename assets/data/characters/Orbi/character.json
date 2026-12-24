@@ -1,0 +1,70 @@
+{
+  "image": "characters/Orbi",
+  "scale": 1.7,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": -240.0,
+    "y": -430.0
+  },
+  "animations": [
+    {
+      "name": "danceLeft",
+      "prefix": "OrbiIdleL",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 380.0
+    },
+    {
+      "name": "danceRight",
+      "prefix": "OrbiIdleR",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -52.0,
+      "offsetY": 389.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "OrbiLeft",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 177.0,
+      "offsetY": 277.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "OrbiRight",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -263.0,
+      "offsetY": 285.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "OrbiUp",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 14.0,
+      "offsetY": 401.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "OrbiDown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -215.0,
+      "offsetY": 110.0
+    }
+  ]
+}

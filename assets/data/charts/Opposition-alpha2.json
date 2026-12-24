@@ -1,0 +1,85 @@
+{
+  "version": "Saxe",
+  "song": "Opposition-alpha2",
+  "bpm": 240.0,
+  "speed": 3.8,
+  "needsVoices": true,
+  "player1": "bf",
+  "player2": "oppositionbambi",
+  "gfVersion": "gf",
+  "stage": "trippy farm",
+  "notes": [
+    {
+      "time": 0.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "2"
+    },
+    {
+      "time": 2.60416666666667,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "16,0.02"
+    },
+    {
+      "time": 2000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "1"
+    },
+    {
+      "time": 4000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "2"
+    },
+    {
+      "time": 6000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "1"
+    },
+    {
+      "time": 8000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "2"
+    },
+    {
+      "time": 10000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "1"
+    },
+    {
+      "time": 12000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "2"
+    },
+    {
+      "time": 14000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "1"
+    },
+    {
+      "time": 16000.0,
+      "lane": 0,
+      "mustPress": false,
+      "sustain": 0,
+      "type": "0"
+    }
+  ],
+  "bpmChanges": [],
+  "events": []
+}

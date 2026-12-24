@@ -1,0 +1,88 @@
+{
+  "image": "characters/joolianlol",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": -20.0,
+    "y": 170.0
+  },
+  "cameraPosition": {
+    "x": -20.0,
+    "y": 60.0
+  },
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "CoolJool_Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 63.0,
+      "offsetY": 5.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "CoolJool_Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -38.0,
+      "offsetY": -2.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "CoolJool_Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 22.0,
+      "offsetY": -62.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "CoolJool_Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 32.0,
+      "offsetY": 66.0
+    },
+    {
+      "name": "danceLeft",
+      "prefix": "CoolJool_IdleUp",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "danceRight",
+      "prefix": "CoolJool_IdleDown",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "ok",
+      "prefix": "CoolJool_ok",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 0.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "cooljool",
+      "prefix": "littletinybabyman",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -100.0,
+      "offsetY": -320.0
+    }
+  ]
+}

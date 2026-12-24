@@ -1,0 +1,61 @@
+{
+  "image": "characters/samber",
+  "scale": 1.0,
+  "flipX": false,
+  "antialiasing": true,
+  "position": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "cameraPosition": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Samber Idle",
+      "fps": 14.0,
+      "loop": true,
+      "indices": [],
+      "offsetX": 2.0,
+      "offsetY": 0.0
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Samber Left",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": 100.0,
+      "offsetY": -20.0
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Samber Right",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -80.0,
+      "offsetY": -20.0
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Samber Down",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -20.0,
+      "offsetY": -120.0
+    },
+    {
+      "name": "singUP",
+      "prefix": "Samber Up",
+      "fps": 24.0,
+      "loop": false,
+      "indices": [],
+      "offsetX": -10.0,
+      "offsetY": 80.0
+    }
+  ]
+}

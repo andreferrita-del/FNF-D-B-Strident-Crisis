@@ -1,0 +1,27 @@
+{
+  "id": "hjoimV2",
+  "name": "hjoimV2",
+  "storyName": "bambi takes a shit and dies",
+  "weekBackground": "",
+  "unlockAfter": "",
+  "songs": [
+    {
+      "name": "hjoim",
+      "character": "banbi",
+      "color": [
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "difficulties": [
+    "Easy",
+    "Normal",
+    "Hard"
+  ],
+  "defaultDifficulty": "Normal",
+  "characters": [],
+  "storyMode": true,
+  "freeplay": true
+}

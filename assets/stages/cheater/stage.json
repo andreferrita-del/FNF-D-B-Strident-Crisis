@@ -1,0 +1,40 @@
+{
+  "name": "cheater",
+  "cameraZoom": 0.9,
+  "background": "",
+  "objects": [
+    {
+      "name": "bambi/cheater",
+      "image": "stages/cheater/Cheater",
+      "x": -600.0,
+      "y": -400.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.0,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "FlagEffect",
+          "values": {
+            "uSpeed": 5.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.0
+    }
+  ],
+  "boyfriend": {
+    "x": 770.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 550.0
+  },
+  "girlfriend": {
+    "x": 400.0,
+    "y": 130.0
+  }
+}

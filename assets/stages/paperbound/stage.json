@@ -1,0 +1,40 @@
+{
+  "name": "paperbound",
+  "cameraZoom": 0.8,
+  "background": "",
+  "objects": [
+    {
+      "name": "paperbound",
+      "image": "stages/paperbound/paperbound",
+      "x": -160.0,
+      "y": -90.0,
+      "scrollX": 1,
+      "scrollY": 1,
+      "scale": 1.3,
+      "antialiasing": true,
+      "shaders": [
+        {
+          "name": "DreamyShader",
+          "values": {
+            "uSpeed": 2.25,
+            "uFrequency": 5,
+            "uWaveAmplitude": 0.1
+          }
+        }
+      ],
+      "scaleY": 1.3
+    }
+  ],
+  "boyfriend": {
+    "x": 770.0,
+    "y": 100.0
+  },
+  "opponent": {
+    "x": 100.0,
+    "y": 100.0
+  },
+  "girlfriend": {
+    "x": 400.0,
+    "y": 130.0
+  }
+}

@@ -13,6 +13,8 @@ import flixel.tweens.FlxEase;
 import flixel.graphics.frames.FlxAtlasFrames;
 import openfl.display.BlendMode;
 
+import Song.SwagSong;
+
 import characters.Character;
 
 class EventLoader
@@ -327,12 +329,8 @@ private function rainbowEyesores(
         if (rainbowCore == null)
             return;
 
-        var bpm:Float = 100;
-
-var bpm:Float = 100;
-
-if (PlayState.SONG != null && PlayState.SONG.bpm > 0)
-    bpm = PlayState.SONG.bpm;
+        var song:SwagSong = PlayState.SONG;
+var bpm:Float = song != null && song.bpm > 0 ? song.bpm : 100;
 
 var fadeDuration:Float = (2 / bpm) * 50;
 

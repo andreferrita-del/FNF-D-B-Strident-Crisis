@@ -329,13 +329,16 @@ private function rainbowEyesores(
         if (rainbowCore == null)
             return;
 
-        var song:SwagSong = PlayState.SONG;
-var bpm:Float = song != null && song.bpm > 0 ? song.bpm : 100;
-
-var fadeDuration:Float = (2 / bpm) * 50;
-
-if (fadeDuration <= 0 || Math.isNaN(fadeDuration))
-    fadeDuration = 0.1;
+        new FlxTimer().start(2.0, function(timer:FlxTimer)
+{
+    FlxTween.tween(eyesore, {alpha: 0}, 0.5, {
+        onComplete: function(tween:FlxTween)
+        {
+            playState.remove(eyesore);
+            eyesore.destroy();
+        }
+    });
+});
 
         // Fade out
         rainbowTween = FlxTween.tween(

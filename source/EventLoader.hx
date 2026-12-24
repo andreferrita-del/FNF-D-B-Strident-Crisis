@@ -4,6 +4,7 @@ package;
 import flixel.FlxG;
 import flixel.FlxSprite;
 import flixel.text.FlxText;
+import PlayState;
 import EventParser.SaxeEvent;
 import flixel.util.FlxColor;
 import flixel.util.FlxTimer;
@@ -328,6 +329,8 @@ private function rainbowEyesores(
 
         var bpm:Float = 100;
 
+var bpm:Float = 100;
+
 if (PlayState.SONG != null && PlayState.SONG.bpm > 0)
     bpm = PlayState.SONG.bpm;
 
@@ -335,8 +338,6 @@ var fadeDuration:Float = (2 / bpm) * 50;
 
 if (fadeDuration <= 0 || Math.isNaN(fadeDuration))
     fadeDuration = 0.1;
-        if (fadeDuration <= 0)
-            fadeDuration = 0.1;
 
         // Fade out
         rainbowTween = FlxTween.tween(
